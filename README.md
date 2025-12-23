@@ -391,6 +391,14 @@ Follow guides in our documentation to see how to enable the support.
 
 We advise you to use training frameworks, including [Axolotl](https://github.com/OpenAccess-AI-Collective/axolotl), [UnSloth](https://github.com/unslothai/unsloth), [Swift](https://github.com/modelscope/swift), [Llama-Factory](https://github.com/hiyouga/LLaMA-Factory), etc., to finetune your models with SFT, DPO, GRPO, etc.
 
+### Model Architecture Modification
+
+If you want to modify the Qwen3 model architecture for custom improvements and fine-tuning, check out our [Model Architecture Modification Guide](https://qwen.readthedocs.io/en/latest/training/model_architecture.html). This guide explains how to:
+- Access and download the model source code from Hugging Face
+- Modify the model architecture (attention mechanisms, layers, etc.)
+- Use your modified model with training frameworks
+- Handle weight compatibility and initialization
+
 
 ## License Agreement
 
